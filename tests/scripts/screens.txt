@@ -1,0 +1,157 @@
+# every picture of the manual, in order: splash play vco1 sync fm mix vcf feg aeg lfo1 fx arp step freeeg name voice global qr
+460 shot
+3000 keys 0x4890
+4360 shot
+4400 keys 0
+4440 btn 6
+4540 shot
+4580 btn 6
+4620 enc 2 1
+4660 enc 5 28
+4700 enc 4 1
+4800 shot
+4840 midi 0xC0 25 0
+4880 btn 8
+4920 btn 6
+4960 btn 6
+5000 btn 6
+5040 enc 2 9
+5140 shot
+5180 midi 0xC0 1 0
+5220 btn 8
+5260 btn 6
+5300 btn 6
+5340 btn 6
+5380 btn 6
+5420 btn 6
+5520 shot
+5560 midi 0xC0 9 0
+5600 btn 8
+5640 btn 6
+5680 btn 6
+5720 btn 6
+5760 btn 6
+5800 btn 6
+5840 btn 6
+5880 btn 6
+5980 shot
+6020 midi 0xC0 6 0
+6060 btn 8
+6100 btn 4
+6200 shot
+6240 btn 4
+6340 shot
+6380 midi 0xC0 0 0
+6420 btn 8
+6460 btn 5
+6560 shot
+6600 btn 2
+6640 keys 0x4890
+7600 shot
+7640 keys 0
+7680 midi 0xC0 24 0
+7720 btn 8
+7760 btn 10
+7800 keys 0x4890
+8760 shot
+8800 keys 0
+9100 midi 0xC0 29 0
+9140 btn 8
+9180 btn 11
+9220 keys 0x80
+10720 enc 2 5
+10820 shot
+10860 keys 0
+11160 midi 0xC0 0 0
+11200 btn 8
+11240 btn 3
+11280 btn 13
+11320 keys 0x4890
+11360 enc 2 5
+11380 enc 3 0
+11430 enc 2 5
+11450 enc 3 -2
+11500 enc 2 4
+11520 enc 3 -3
+11570 enc 2 3
+11590 enc 3 -4
+11640 enc 2 2
+11660 enc 3 -4
+11710 enc 2 0
+11730 enc 3 -4
+11780 enc 2 -1
+11800 enc 3 -3
+11850 enc 2 -3
+11870 enc 3 -1
+11920 enc 2 -4
+11940 enc 3 0
+11990 enc 2 -5
+12010 enc 3 2
+12030 enc 4 2
+12060 enc 2 -5
+12080 enc 3 3
+12100 enc 4 2
+12130 enc 2 -5
+12150 enc 3 4
+12170 enc 4 2
+12200 enc 2 -4
+12220 enc 3 4
+12240 enc 4 2
+12270 enc 2 -3
+12290 enc 3 4
+12310 enc 4 2
+12340 enc 2 -2
+12360 enc 3 3
+12380 enc 4 2
+12410 enc 2 0
+12430 enc 3 1
+12450 enc 4 2
+12480 enc 2 1
+12500 enc 3 0
+12520 enc 4 2
+12550 enc 2 3
+12570 enc 3 -2
+12590 enc 4 -2
+12620 enc 2 4
+12640 enc 3 -3
+12660 enc 4 -2
+12690 enc 2 5
+12710 enc 3 -4
+12730 enc 4 -2
+12760 enc 2 5
+12780 enc 3 -4
+12800 enc 4 -2
+12830 enc 2 5
+12850 enc 3 -3
+12870 enc 4 -2
+12900 enc 2 4
+12920 enc 3 -2
+12940 enc 4 -2
+12970 enc 2 3
+12990 enc 3 -1
+13010 enc 4 -2
+13940 shot
+13980 keys 0
+14000 btn 13
+14280 midi 0xC0 0 0
+14320 btn 8
+14360 btn 9
+14400 keys 8
+14440 keys 0
+14480 keys 1048576
+14520 keys 0
+14560 keys 262144
+14600 keys 0
+14640 keys 1024
+14680 keys 0
+14780 shot
+14820 btn 8
+14860 btn 7
+14960 shot
+15000 btn 7
+15100 shot
+15140 btn 8
+15380 btndown 8
+20640 shot
+20680 btnup 8
+20720 end

@@ -1,0 +1,4 @@
+# a chord on the sound that plays first
+3000 keys 0x4890
+5000 keys 0
+7000 end
