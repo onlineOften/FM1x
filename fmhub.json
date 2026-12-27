@@ -1,0 +1,15 @@
+{
+  "what": "A ten-voice virtual analog synth in the spirit of late-90s analog modelling keyboards: two oscillators with sync, FM and ring mod, six filter types, two scenes that morph, a drawn four-track EG, arp and step sequencer. 32 warm, worn sounds: tape pads, sub basses, airy leads, arps.",
+  "displayname": "FM1x",
+  "author": "drip-133",
+  "kinds": [
+    "synth"
+  ],
+  "devices": [
+    "m-vave-fm-1"
+  ],
+  "image": "docs/img/play.png",
+  "color": "#5C8CE2",
+  "sounds": "none",
+  "verify": ""
+}
